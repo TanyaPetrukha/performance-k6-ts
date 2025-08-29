@@ -1,20 +1,22 @@
 import { Base } from "./Base.ts";
+// @ts-ignore
+import { randomString } from 'https://jslib.k6.io/k6-utils/1.2.0/index.js';
 
 export class Articles extends Base {
   readonly articleData: object = {
     article: {
       author: {},
-      title: "K6 test",
-      description: "test",
-      body: "test",
-      tagList: [],
+      title: randomString(8),
+      description: randomString(50),
+      body: randomString(15),
+      tagList: ["test"],
     },
   };
   readonly updatedArticle: object = {
-    title: "K6 updated",
-    description: "test updated",
-    body: "test updated",
-    tagList: [],
+    title: randomString(10) + "updated",
+    description: randomString(50) + "updated",
+    body: randomString(25),
+    tagList: ["test", "k6"],
     author: {},
   };
 

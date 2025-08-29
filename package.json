@@ -10,10 +10,6 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "@types/k6": "^1.2.0",
-    "dotenv": "^17.2.1"
-  },
-  "devDependencies": {
-    "@types/node": "^24.3.0"
+    "@types/k6": "^1.2.0"
   }
 }
